@@ -1,0 +1,121 @@
+- generic [ref=e1]:
+  - generic [ref=e6]:
+    - navigation [ref=e7]:
+      - generic [ref=e1518]:
+        - generic [ref=e1519] [cursor=pointer]: Snooker Manager
+        - generic [ref=e1522]:
+          - generic [ref=e1523] [cursor=pointer]:
+            - generic [ref=e1524]: 
+            - text: Home
+          - generic [ref=e1525] [cursor=pointer]:
+            - generic [ref=e1526]: 
+            - text: Players
+          - generic [ref=e1527] [cursor=pointer]:
+            - generic [ref=e1528]: 
+            - text: Teams
+          - generic [ref=e1529] [cursor=pointer]:
+            - generic [ref=e1530]: 
+            - text: Tournament
+          - generic [ref=e1531] [cursor=pointer]:
+            - generic [ref=e1532]: 
+            - text: History
+          - generic [ref=e1533] [cursor=pointer]:
+            - generic [ref=e1534]: 
+            - text: Rules
+          - generic [ref=e1535] [cursor=pointer]:
+            - generic [ref=e1536]: 
+            - text: My Games
+          - generic [ref=e1537] [cursor=pointer]:
+            - generic [ref=e1538]: 
+            - text: Admin
+        - generic [ref=e1539]:
+          - generic [ref=e1540]:
+            - generic [ref=e1541]: 
+            - text: Supabase
+          - button "Logout" [ref=e1542] [cursor=pointer]
+          - text: 
+      - text:        
+    - main [ref=e24]:
+      - generic [ref=e1543]:
+        - generic [ref=e1544]:
+          - generic [ref=e1546]:
+            - generic [ref=e1547]:
+              - generic [ref=e1548]: 
+              - heading "Tournament" [level=1] [ref=e1550]
+            - paragraph [ref=e1551]: Championship 2026
+          - generic [ref=e1552]:
+            - generic [ref=e1553]: Singles
+            - generic [ref=e1554]: Progress:0/7
+            - button " Reset" [active] [ref=e1555] [cursor=pointer]:
+              - generic [ref=e1556]: 
+              - text: Reset
+        - paragraph [ref=e1559]: "Current Round: Quarter Finals"
+        - generic [ref=e1561]:
+          - generic [ref=e1562]:
+            - heading "Quarter Finals" [level=4] [ref=e1563]
+            - generic [ref=e1564]:
+              - generic [ref=e1565]:
+                - generic [ref=e1566]:
+                  - generic [ref=e1567]: Quarter Finals
+                  - generic [ref=e1568]: Play
+                - generic [ref=e1569]:
+                  - generic [ref=e1570]: Joash B
+                  - generic [ref=e1574]: Cyril Lucas Samuel
+              - generic [ref=e1578]:
+                - generic [ref=e1579]:
+                  - generic [ref=e1580]: Quarter Finals
+                  - generic [ref=e1581]: Play
+                - generic [ref=e1582]:
+                  - generic [ref=e1583]: Sushant
+                  - generic [ref=e1587]: Nitesh Reddy
+              - generic [ref=e1591]:
+                - generic [ref=e1592]:
+                  - generic [ref=e1593]: Quarter Finals
+                  - generic [ref=e1594]: Play
+                - generic [ref=e1595]:
+                  - generic [ref=e1596]: Dennis G
+                  - generic [ref=e1600]: Jude
+              - generic [ref=e1604]:
+                - generic [ref=e1605]:
+                  - generic [ref=e1606]: Quarter Finals
+                  - generic [ref=e1607]: Play
+                - generic [ref=e1608]:
+                  - generic [ref=e1609]: Josh
+                  - generic [ref=e1613]: Vikash Denzil
+          - generic [ref=e1617]: 
+          - generic [ref=e1619]:
+            - heading "Semi Finals" [level=4] [ref=e1620]
+            - generic [ref=e1621]:
+              - generic [ref=e1622]:
+                - generic [ref=e1623]:
+                  - generic [ref=e1624]: Semi Finals
+                  - generic [ref=e1625]: TBD
+                - generic [ref=e1626]:
+                  - generic [ref=e1627]: TBD
+                  - generic [ref=e1631]: TBD
+              - generic [ref=e1635]:
+                - generic [ref=e1636]:
+                  - generic [ref=e1637]: Semi Finals
+                  - generic [ref=e1638]: TBD
+                - generic [ref=e1639]:
+                  - generic [ref=e1640]: TBD
+                  - generic [ref=e1644]: TBD
+          - generic [ref=e1648]: 
+          - generic [ref=e1650]:
+            - heading "Final" [level=4] [ref=e1651]
+            - generic [ref=e1653]:
+              - generic [ref=e1654]:
+                - generic [ref=e1655]: Final
+                - generic [ref=e1656]: TBD
+              - generic [ref=e1657]:
+                - generic [ref=e1658]: TBD
+                - generic [ref=e1662]: TBD
+    - contentinfo [ref=e41]:
+      - paragraph [ref=e1667]: Premium Snooker Tournament Manager & Rulebook
+  - generic [ref=e1671]:
+    - generic [ref=e1672]: 
+    - heading "Reset Tournament?" [level=3] [ref=e1673]
+    - paragraph [ref=e1674]: This will clear the current bracket.
+    - generic [ref=e1675]:
+      - button "Cancel" [ref=e1676] [cursor=pointer]
+      - button "Reset" [ref=e1677] [cursor=pointer]

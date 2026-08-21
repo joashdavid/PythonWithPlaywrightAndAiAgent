@@ -1,0 +1,142 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e862]:
+      - generic [ref=e863] [cursor=pointer]: Snooker Manager
+      - generic [ref=e866]:
+        - generic [ref=e867] [cursor=pointer]:
+          - generic [ref=e868]: 
+          - text: Home
+        - generic [ref=e869] [cursor=pointer]:
+          - generic [ref=e870]: 
+          - text: Players
+        - generic [ref=e871] [cursor=pointer]:
+          - generic [ref=e872]: 
+          - text: Teams
+        - generic [ref=e873] [cursor=pointer]:
+          - generic [ref=e874]: 
+          - text: Tournament
+        - generic [ref=e875] [cursor=pointer]:
+          - generic [ref=e876]: 
+          - text: History
+        - generic [ref=e877] [cursor=pointer]:
+          - generic [ref=e878]: 
+          - text: Rules
+        - generic [ref=e879] [cursor=pointer]:
+          - generic [ref=e880]: 
+          - text: My Games
+        - generic [ref=e881] [cursor=pointer]:
+          - generic [ref=e882]: 
+          - text: Admin
+      - generic [ref=e883]:
+        - generic [ref=e884]:
+          - generic [ref=e885]: 
+          - text: Supabase
+        - button "Logout" [ref=e886] [cursor=pointer]
+        - text: 
+    - text:        
+  - main [ref=e24]:
+    - generic [ref=e887]:
+      - heading "RULEBOOK" [level=1] [ref=e888]
+      - paragraph [ref=e889]: SNOOKER & 8-BALL POOL
+      - paragraph [ref=e890]: Master the table. Know the rules. Play the game.
+    - generic [ref=e891]:
+      - generic [ref=e892] [cursor=pointer]:
+        - heading "SNOOKER" [level=2] [ref=e894]
+        - paragraph [ref=e895]: Learn the rules
+      - generic [ref=e896] [cursor=pointer]:
+        - generic [ref=e897]: "8"
+        - heading "8-BALL POOL" [level=2] [ref=e899]
+        - paragraph [ref=e900]: Learn the rules
+    - textbox "Search rules..." [ref=e902]
+    - generic [ref=e904]:
+      - generic [ref=e905]:
+        - button "01 Objective of the Game +" [ref=e906] [cursor=pointer]:
+          - generic [ref=e907]:
+            - generic [ref=e908]: "01"
+            - heading "Objective of the Game" [level=3] [ref=e909]
+          - generic [ref=e910]: +
+        - paragraph [ref=e911]: "Snooker is a cue sport played on a rectangular table. The objective is to score points by potting balls in a specific order: a red ball followed by a colored ball. The player with the most points at the end of the frame wins."
+      - generic [ref=e912]:
+        - button "02 Equipment +" [ref=e913] [cursor=pointer]:
+          - generic [ref=e914]:
+            - generic [ref=e915]: "02"
+            - heading "Equipment" [level=3] [ref=e916]
+          - generic [ref=e917]: +
+        - paragraph [ref=e918]: You need a standard 12x6 foot snooker table, a cue, a white cue ball, 15 red balls worth 1 point each, and 6 colored balls worth varying points.
+      - generic [ref=e919]:
+        - button "03 Ball Values +" [ref=e920] [cursor=pointer]:
+          - generic [ref=e921]:
+            - generic [ref=e922]: "03"
+            - heading "Ball Values" [level=3] [ref=e923]
+          - generic [ref=e924]: +
+        - generic [ref=e925]:
+          - generic [ref=e926]: Red (1)
+          - generic [ref=e929]:
+            - generic [ref=e930]: "2"
+            - generic [ref=e931]: Yellow (2)
+          - generic [ref=e932]:
+            - generic [ref=e933]: "3"
+            - generic [ref=e934]: Green (3)
+          - generic [ref=e935]:
+            - generic [ref=e936]: "4"
+            - generic [ref=e937]: Brown (4)
+          - generic [ref=e938]:
+            - generic [ref=e939]: "5"
+            - generic [ref=e940]: Blue (5)
+          - generic [ref=e941]:
+            - generic [ref=e942]: "6"
+            - generic [ref=e943]: Pink (6)
+          - generic [ref=e944]:
+            - generic [ref=e945]: "7"
+            - generic [ref=e946]: Black (7)
+      - generic [ref=e947]:
+        - button "04 Starting the Game +" [ref=e948] [cursor=pointer]:
+          - generic [ref=e949]:
+            - generic [ref=e950]: "04"
+            - heading "Starting the Game" [level=3] [ref=e951]
+          - generic [ref=e952]: +
+        - paragraph [ref=e953]: The reds are arranged in a triangle, and the colors are placed on their designated spots. The cue ball is played from anywhere within the "D" half-circle.
+      - generic [ref=e954]:
+        - button "05 How a Turn Works +" [ref=e955] [cursor=pointer]:
+          - generic [ref=e956]:
+            - generic [ref=e957]: "05"
+            - heading "How a Turn Works" [level=3] [ref=e958]
+          - generic [ref=e959]: +
+        - paragraph [ref=e960]: You must hit a red ball first. If you pot a red, you must then attempt to pot a color. If successful, the color is re-spotted, and you continue by aiming for another red. If you fail to pot a ball or commit a foul, your turn ends.
+      - generic [ref=e961]:
+        - button "06 Reds and Colours Sequence +" [ref=e962] [cursor=pointer]:
+          - generic [ref=e963]:
+            - generic [ref=e964]: "06"
+            - heading "Reds and Colours Sequence" [level=3] [ref=e965]
+          - generic [ref=e966]: +
+        - paragraph [ref=e967]: "The sequence is strictly Red → Color → Red → Color. After all 15 reds are cleared, you must pot the colors in ascending order of value: Yellow (2), Green (3), Brown (4), Blue (5), Pink (6), and finally Black (7)."
+      - generic [ref=e968]:
+        - button "07 Scoring & Breaks +" [ref=e969] [cursor=pointer]:
+          - generic [ref=e970]:
+            - generic [ref=e971]: "07"
+            - heading "Scoring & Breaks" [level=3] [ref=e972]
+          - generic [ref=e973]: +
+        - paragraph [ref=e974]: A "break" is the total number of points scored in one consecutive visit to the table. The standard maximum break in snooker is 147 points, achieved by potting all 15 reds with blacks, followed by all colors.
+      - generic [ref=e975]:
+        - button "08 Common Fouls +" [ref=e976] [cursor=pointer]:
+          - generic [ref=e977]:
+            - generic [ref=e978]: "08"
+            - heading "Common Fouls" [level=3] [ref=e979]
+          - generic [ref=e980]: +
+        - paragraph [ref=e981]: Fouls include hitting the wrong ball first, potting the cue ball, or failing to hit a ball on. Fouls result in a minimum of 4 points awarded to the opponent (or more depending on the ball involved).
+      - generic [ref=e982]:
+        - button "09 Free Ball +" [ref=e983] [cursor=pointer]:
+          - generic [ref=e984]:
+            - generic [ref=e985]: "09"
+            - heading "Free Ball" [level=3] [ref=e986]
+          - generic [ref=e987]: +
+        - paragraph [ref=e988]: If a foul leaves you snookered (unable to hit both extreme edges of the ball on directly), the referee will call a "free ball." You can then nominate any ball as the ball on.
+      - generic [ref=e989]:
+        - button "10 End of Frame +" [ref=e990] [cursor=pointer]:
+          - generic [ref=e991]:
+            - generic [ref=e992]: "10"
+            - heading "End of Frame" [level=3] [ref=e993]
+          - generic [ref=e994]: +
+        - paragraph [ref=e995]: The frame ends when the final black ball is potted or a foul is committed on it. The player with the most points wins the frame.
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e997]: Premium Snooker Tournament Manager & Rulebook

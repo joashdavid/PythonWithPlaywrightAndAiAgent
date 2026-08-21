@@ -1,0 +1,139 @@
+- generic [ref=e1]:
+  - generic [ref=e6]:
+    - navigation [ref=e7]:
+      - generic [ref=e175]:
+        - generic [ref=e176] [cursor=pointer]: Snooker Manager
+        - generic [ref=e179]:
+          - generic [ref=e180] [cursor=pointer]:
+            - generic [ref=e181]: 
+            - text: Home
+          - generic [ref=e182] [cursor=pointer]:
+            - generic [ref=e183]: 
+            - text: Players
+          - generic [ref=e184] [cursor=pointer]:
+            - generic [ref=e185]: 
+            - text: Teams
+          - generic [ref=e186] [cursor=pointer]:
+            - generic [ref=e187]: 
+            - text: Tournament
+          - generic [ref=e188] [cursor=pointer]:
+            - generic [ref=e189]: 
+            - text: History
+          - generic [ref=e190] [cursor=pointer]:
+            - generic [ref=e191]: 
+            - text: Rules
+          - generic [ref=e192] [cursor=pointer]:
+            - generic [ref=e193]: 
+            - text: My Games
+          - generic [ref=e194] [cursor=pointer]:
+            - generic [ref=e195]: 
+            - text: Admin
+        - generic [ref=e196]:
+          - generic [ref=e197]:
+            - generic [ref=e198]: 
+            - text: Supabase
+          - button "Logout" [ref=e199] [cursor=pointer]
+          - text: 
+      - text:        
+    - main [ref=e24]:
+      - generic [ref=e200]:
+        - generic [ref=e201]:
+          - generic [ref=e202]:
+            - generic [ref=e203]: 
+            - heading "Players" [level=1] [ref=e205]
+          - paragraph [ref=e206]: 8 registered players
+        - generic [ref=e207]:
+          - paragraph [ref=e208]: 8 players
+          - button "+ Add Player" [ref=e209] [cursor=pointer]:
+            - generic [ref=e210]: +
+            - text: Add Player
+        - generic [ref=e211]:
+          - generic [ref=e212]:
+            - generic [ref=e214]:
+              - generic [ref=e215]: JB
+              - generic [ref=e216]:
+                - heading "Joash B" [level=3] [ref=e217]
+                - paragraph [ref=e218]: "Age: 28"
+            - generic [ref=e219]:
+              - button "View" [ref=e220] [cursor=pointer]
+              - button "Edit" [ref=e221] [cursor=pointer]
+              - button "Delete" [active] [ref=e222] [cursor=pointer]
+          - generic [ref=e223]:
+            - generic [ref=e225]:
+              - generic [ref=e226]: VD
+              - generic [ref=e227]:
+                - heading "Vikash Denzil" [level=3] [ref=e228]
+                - paragraph [ref=e229]: "Age: 27"
+            - generic [ref=e230]:
+              - button "View" [ref=e231] [cursor=pointer]
+              - button "Edit" [ref=e232] [cursor=pointer]
+              - button "Delete" [ref=e233] [cursor=pointer]
+          - generic [ref=e234]:
+            - generic [ref=e236]:
+              - generic [ref=e237]: NR
+              - generic [ref=e238]:
+                - heading "Nitesh Reddy" [level=3] [ref=e239]
+                - paragraph [ref=e240]: "Age: 29"
+            - generic [ref=e241]:
+              - button "View" [ref=e242] [cursor=pointer]
+              - button "Edit" [ref=e243] [cursor=pointer]
+              - button "Delete" [ref=e244] [cursor=pointer]
+          - generic [ref=e245]:
+            - generic [ref=e247]:
+              - generic [ref=e248]: DG
+              - generic [ref=e249]:
+                - heading "Dennis G" [level=3] [ref=e250]
+                - paragraph [ref=e251]: "Age: 28"
+            - generic [ref=e252]:
+              - button "View" [ref=e253] [cursor=pointer]
+              - button "Edit" [ref=e254] [cursor=pointer]
+              - button "Delete" [ref=e255] [cursor=pointer]
+          - generic [ref=e256]:
+            - generic [ref=e258]:
+              - generic [ref=e259]: CL
+              - generic [ref=e260]:
+                - heading "Cyril Lucas Samuel" [level=3] [ref=e261]
+                - paragraph [ref=e262]: "Age: 29"
+            - generic [ref=e263]:
+              - button "View" [ref=e264] [cursor=pointer]
+              - button "Edit" [ref=e265] [cursor=pointer]
+              - button "Delete" [ref=e266] [cursor=pointer]
+          - generic [ref=e267]:
+            - generic [ref=e269]:
+              - generic [ref=e270]: J
+              - generic [ref=e271]:
+                - heading "Josh" [level=3] [ref=e272]
+                - paragraph [ref=e273]: "Age: 24"
+            - generic [ref=e274]:
+              - button "View" [ref=e275] [cursor=pointer]
+              - button "Edit" [ref=e276] [cursor=pointer]
+              - button "Delete" [ref=e277] [cursor=pointer]
+          - generic [ref=e278]:
+            - generic [ref=e280]:
+              - generic [ref=e281]: S
+              - generic [ref=e282]:
+                - heading "Sushant" [level=3] [ref=e283]
+                - paragraph [ref=e284]: "Age: 25"
+            - generic [ref=e285]:
+              - button "View" [ref=e286] [cursor=pointer]
+              - button "Edit" [ref=e287] [cursor=pointer]
+              - button "Delete" [ref=e288] [cursor=pointer]
+          - generic [ref=e289]:
+            - generic [ref=e291]:
+              - generic [ref=e292]: J
+              - generic [ref=e293]:
+                - heading "Jude" [level=3] [ref=e294]
+                - paragraph [ref=e295]: "Age: 25"
+            - generic [ref=e296]:
+              - button "View" [ref=e297] [cursor=pointer]
+              - button "Edit" [ref=e298] [cursor=pointer]
+              - button "Delete" [ref=e299] [cursor=pointer]
+    - contentinfo [ref=e41]:
+      - paragraph [ref=e301]: Premium Snooker Tournament Manager & Rulebook
+  - generic [ref=e349]:
+    - generic [ref=e350]: 
+    - heading "Delete Player?" [level=3] [ref=e351]
+    - paragraph [ref=e352]: Are you sure you want to delete Joash B?
+    - generic [ref=e353]:
+      - button "Cancel" [ref=e354] [cursor=pointer]
+      - button "Delete" [ref=e355] [cursor=pointer]

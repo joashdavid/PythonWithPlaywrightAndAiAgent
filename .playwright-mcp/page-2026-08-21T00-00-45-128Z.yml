@@ -1,0 +1,55 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e6]:
+    - navigation [ref=e7]:
+      - generic [ref=e1679]:
+        - generic [ref=e1680] [cursor=pointer]: Snooker Manager
+        - generic [ref=e1683]:
+          - generic [ref=e1684] [cursor=pointer]:
+            - generic [ref=e1685]: 
+            - text: Home
+          - generic [ref=e1686] [cursor=pointer]:
+            - generic [ref=e1687]: 
+            - text: Players
+          - generic [ref=e1688] [cursor=pointer]:
+            - generic [ref=e1689]: 
+            - text: Teams
+          - generic [ref=e1690] [cursor=pointer]:
+            - generic [ref=e1691]: 
+            - text: Tournament
+          - generic [ref=e1692] [cursor=pointer]:
+            - generic [ref=e1693]: 
+            - text: History
+          - generic [ref=e1694] [cursor=pointer]:
+            - generic [ref=e1695]: 
+            - text: Rules
+          - generic [ref=e1696] [cursor=pointer]:
+            - generic [ref=e1697]: 
+            - text: My Games
+          - generic [ref=e1698] [cursor=pointer]:
+            - generic [ref=e1699]: 
+            - text: Admin
+        - generic [ref=e1700]:
+          - generic [ref=e1701]:
+            - generic [ref=e1702]: 
+            - text: Supabase
+          - button "Logout" [ref=e1703] [cursor=pointer]
+          - text: 
+      - text:        
+    - main [ref=e24]:
+      - generic [ref=e1704]:
+        - generic [ref=e1705]:
+          - generic [ref=e1706]:
+            - generic [ref=e1707]: 
+            - heading "Tournament" [level=1] [ref=e1709]
+          - paragraph [ref=e1710]: Knockout bracket
+        - generic [ref=e1711]:
+          - generic [ref=e1712]: 
+          - paragraph [ref=e1713]: No active tournament
+          - button " Go to Teams" [ref=e1714] [cursor=pointer]:
+            - generic [ref=e1715]: 
+            - text: Go to Teams
+    - contentinfo [ref=e41]:
+      - paragraph [ref=e1717]: Premium Snooker Tournament Manager & Rulebook
+  - generic [ref=e1718]:
+    - generic [ref=e1719]: 
+    - generic [ref=e1720]: Tournament reset

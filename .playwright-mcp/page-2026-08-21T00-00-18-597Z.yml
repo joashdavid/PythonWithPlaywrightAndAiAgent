@@ -1,0 +1,78 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e6]:
+    - navigation [ref=e7]:
+      - generic [ref=e1354]:
+        - generic [ref=e1355] [cursor=pointer]: Snooker Manager
+        - generic [ref=e1358]:
+          - generic [ref=e1359] [cursor=pointer]:
+            - generic [ref=e1360]: 
+            - text: Home
+          - generic [ref=e1361] [cursor=pointer]:
+            - generic [ref=e1362]: 
+            - text: Players
+          - generic [ref=e1363] [cursor=pointer]:
+            - generic [ref=e1364]: 
+            - text: Teams
+          - generic [ref=e1365] [cursor=pointer]:
+            - generic [ref=e1366]: 
+            - text: Tournament
+          - generic [ref=e1367] [cursor=pointer]:
+            - generic [ref=e1368]: 
+            - text: History
+          - generic [ref=e1369] [cursor=pointer]:
+            - generic [ref=e1370]: 
+            - text: Rules
+          - generic [ref=e1371] [cursor=pointer]:
+            - generic [ref=e1372]: 
+            - text: My Games
+          - generic [ref=e1373] [cursor=pointer]:
+            - generic [ref=e1374]: 
+            - text: Admin
+        - generic [ref=e1375]:
+          - generic [ref=e1376]:
+            - generic [ref=e1377]: 
+            - text: Supabase
+          - button "Logout" [ref=e1378] [cursor=pointer]
+          - text: 
+      - text:        
+    - main [ref=e24]:
+      - generic [ref=e1380]:
+        - generic [ref=e1381] [cursor=pointer]
+        - heading "Snooker Manager" [level=1] [ref=e1382]
+        - paragraph [ref=e1383]: Premium tournament management. Singles or Doubles. Create your bracket, play the matches, and crown the champion.
+        - generic [ref=e1384]:
+          - button " Admin Dashboard" [ref=e1385] [cursor=pointer]:
+            - generic [ref=e1386]: 
+            - text: Admin Dashboard
+          - button " View Rules" [ref=e1387] [cursor=pointer]:
+            - generic [ref=e1388]: 
+            - text: View Rules
+      - generic [ref=e1389]:
+        - generic [ref=e1390]:
+          - generic [ref=e1391]:
+            - generic [ref=e1392]: 
+            - paragraph [ref=e1393]: "8"
+            - paragraph [ref=e1394]: Players
+          - generic [ref=e1395]:
+            - generic [ref=e1396]: 
+            - paragraph [ref=e1397]: "0"
+            - paragraph [ref=e1398]: Teams
+          - generic [ref=e1399]:
+            - generic [ref=e1400]: 
+            - paragraph [ref=e1401]: "3"
+            - paragraph [ref=e1402]: Matches
+          - generic [ref=e1403]:
+            - generic [ref=e1404]: 
+            - paragraph [ref=e1405]: Completed
+            - paragraph [ref=e1406]: Tournament
+        - generic [ref=e1408]:
+          - generic [ref=e1409]: 
+          - paragraph [ref=e1410]: Latest Champion
+          - heading "Team 1" [level=3] [ref=e1411]
+          - paragraph [ref=e1412]: Joash B + Vikash Denzil
+          - paragraph [ref=e1413]: Congratulations!
+    - contentinfo [ref=e41]:
+      - paragraph [ref=e1415]: Premium Snooker Tournament Manager & Rulebook
+  - generic [ref=e1416]:
+    - generic [ref=e1417]: 
+    - generic [ref=e1418]: Logged in successfully

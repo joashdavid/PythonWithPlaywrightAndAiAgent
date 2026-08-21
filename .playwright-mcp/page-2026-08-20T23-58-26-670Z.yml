@@ -1,0 +1,101 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e644]:
+      - generic [ref=e645] [cursor=pointer]: Snooker Manager
+      - generic [ref=e648]:
+        - generic [ref=e649] [cursor=pointer]:
+          - generic [ref=e650]: 
+          - text: Home
+        - generic [ref=e651] [cursor=pointer]:
+          - generic [ref=e652]: 
+          - text: Players
+        - generic [ref=e653] [cursor=pointer]:
+          - generic [ref=e654]: 
+          - text: Teams
+        - generic [ref=e655] [cursor=pointer]:
+          - generic [ref=e656]: 
+          - text: Tournament
+        - generic [ref=e657] [cursor=pointer]:
+          - generic [ref=e658]: 
+          - text: History
+        - generic [ref=e659] [cursor=pointer]:
+          - generic [ref=e660]: 
+          - text: Rules
+        - generic [ref=e661] [cursor=pointer]:
+          - generic [ref=e662]: 
+          - text: My Games
+        - generic [ref=e663] [cursor=pointer]:
+          - generic [ref=e664]: 
+          - text: Admin
+      - generic [ref=e665]:
+        - generic [ref=e666]:
+          - generic [ref=e667]: 
+          - text: Supabase
+        - button "Logout" [ref=e668] [cursor=pointer]
+        - text: 
+    - text:        
+  - main [ref=e24]:
+    - generic [ref=e669]:
+      - generic [ref=e670]:
+        - generic [ref=e671]:
+          - generic [ref=e672]: 
+          - heading "Tournament" [level=1] [ref=e674]
+        - paragraph [ref=e675]: Championship 2026
+      - generic [ref=e677]:
+        - generic [ref=e678]: 
+        - paragraph [ref=e679]: Tournament Champions
+        - generic [ref=e680]: Teams / Doubles
+        - heading "Team 1" [level=2] [ref=e681]
+        - paragraph [ref=e682]: Joash B + Vikash Denzil
+        - paragraph [ref=e683]: Congratulations!
+        - button " Start New Tournament" [ref=e684] [cursor=pointer]:
+          - generic [ref=e685]: 
+          - text: Start New Tournament
+      - generic [ref=e687]:
+        - generic [ref=e688]:
+          - heading "Semi Finals" [level=4] [ref=e689]
+          - generic [ref=e690]:
+            - generic [ref=e691]:
+              - generic [ref=e692]:
+                - generic [ref=e693]: Semi Finals
+                - generic [ref=e694]: 
+              - generic [ref=e696]:
+                - generic [ref=e697]:
+                  - generic [ref=e698]: Joash B + Vikash Denzil
+                  - generic [ref=e701]: "10"
+                - generic [ref=e702]:
+                  - generic [ref=e703]: Josh + Dennis G
+                  - generic [ref=e706]: "0"
+            - generic [ref=e707]:
+              - generic [ref=e708]:
+                - generic [ref=e709]: Semi Finals
+                - generic [ref=e710]: 
+              - generic [ref=e712]:
+                - generic [ref=e713]:
+                  - generic [ref=e714]: Nitesh Reddy + Sushant
+                  - generic [ref=e717]: "1"
+                - generic [ref=e718]:
+                  - generic [ref=e719]: Jude + Cyril Lucas Samuel
+                  - generic [ref=e722]: "0"
+        - generic [ref=e723]: 
+        - generic [ref=e725]:
+          - heading "Final" [level=4] [ref=e726]
+          - generic [ref=e728]:
+            - generic [ref=e729]:
+              - generic [ref=e730]: Final
+              - generic [ref=e731]: 
+            - generic [ref=e733]:
+              - generic [ref=e734]:
+                - generic [ref=e735]: Joash B + Vikash Denzil
+                - generic [ref=e738]: "10"
+              - generic [ref=e739]:
+                - generic [ref=e740]: Nitesh Reddy + Sushant
+                - generic [ref=e743]: "0"
+        - generic [ref=e744]: 
+        - generic [ref=e746]:
+          - heading "Champion" [level=4] [ref=e747]
+          - generic [ref=e748]:
+            - generic [ref=e749]: 
+            - paragraph [ref=e750]: Joash B + Vikash Denzil
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e752]: Premium Snooker Tournament Manager & Rulebook

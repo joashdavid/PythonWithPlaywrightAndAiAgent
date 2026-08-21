@@ -1,0 +1,39 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e1722]:
+      - generic [ref=e1723] [cursor=pointer]: Snooker Manager
+      - generic [ref=e1726]:
+        - generic [ref=e1727] [cursor=pointer]:
+          - generic [ref=e1728]: 
+          - text: Home
+        - generic [ref=e1729] [cursor=pointer]:
+          - generic [ref=e1730]: 
+          - text: History
+        - generic [ref=e1731] [cursor=pointer]:
+          - generic [ref=e1732]: 
+          - text: Rules
+      - generic [ref=e1733]:
+        - generic [ref=e1734]:
+          - generic [ref=e1735]: 
+          - text: Supabase
+        - button "Login" [ref=e1736] [cursor=pointer]
+        - text: 
+    - text:   
+  - main [ref=e24]:
+    - generic [ref=e1738]:
+      - generic [ref=e1739] [cursor=pointer]
+      - heading "Snooker Manager" [level=1] [ref=e1740]
+      - paragraph [ref=e1741]: Premium tournament management. Singles or Doubles. Create your bracket, play the matches, and crown the champion.
+      - generic [ref=e1742]:
+        - button " Sign In" [ref=e1743] [cursor=pointer]:
+          - generic [ref=e1744]: 
+          - text: Sign In
+        - button " View Rules" [ref=e1745] [cursor=pointer]:
+          - generic [ref=e1746]: 
+          - text: View Rules
+    - generic [ref=e1749]:
+      - generic [ref=e1750]: 
+      - heading "Statistics Locked" [level=3] [ref=e1751]
+      - paragraph [ref=e1752]: Please sign in to view tournament statistics, champions, and history.
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e1754]: Premium Snooker Tournament Manager & Rulebook

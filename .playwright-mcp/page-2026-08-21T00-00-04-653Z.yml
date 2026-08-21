@@ -1,0 +1,38 @@
+- generic [ref=e1]:
+  - generic [ref=e6]:
+    - navigation [ref=e7]:
+      - generic [ref=e1319]:
+        - generic [ref=e1320] [cursor=pointer]: Snooker Manager
+        - generic [ref=e1323]:
+          - generic [ref=e1324] [cursor=pointer]:
+            - generic [ref=e1325]: 
+            - text: Home
+          - generic [ref=e1326] [cursor=pointer]:
+            - generic [ref=e1327]: 
+            - text: History
+          - generic [ref=e1328] [cursor=pointer]:
+            - generic [ref=e1329]: 
+            - text: Rules
+        - generic [ref=e1330]:
+          - generic [ref=e1331]:
+            - generic [ref=e1332]: 
+            - text: Supabase
+          - button "Login" [ref=e1333] [cursor=pointer]
+          - text: 
+      - text:   
+    - main [ref=e24]:
+      - generic [ref=e1335]:
+        - generic [ref=e1336]:
+          - generic [ref=e1337] [cursor=pointer]
+          - heading "Manager Login" [level=2] [ref=e1338]
+          - paragraph [ref=e1339]: Sign in to manage tournaments
+        - generic [ref=e1340]:
+          - textbox "Admin Email" [ref=e1341]: invalid-test-user@example.invalid
+          - textbox "Password" [ref=e1342]: invalid-password-for-audit
+          - button "Login" [active] [ref=e1343] [cursor=pointer]
+          - paragraph [ref=e1344]: Don't have an account? Register
+    - contentinfo [ref=e41]:
+      - paragraph [ref=e1346]: Premium Snooker Tournament Manager & Rulebook
+  - generic [ref=e1350]:
+    - generic [ref=e1351]: 
+    - generic [ref=e1352]: Invalid login credentials

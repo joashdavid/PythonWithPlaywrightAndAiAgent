@@ -1,0 +1,37 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e404]:
+      - generic [ref=e405] [cursor=pointer]: Snooker Manager
+      - generic [ref=e408]:
+        - generic [ref=e409] [cursor=pointer]:
+          - generic [ref=e410]: 
+          - text: Home
+        - generic [ref=e411] [cursor=pointer]:
+          - generic [ref=e412]: 
+          - text: History
+        - generic [ref=e413] [cursor=pointer]:
+          - generic [ref=e414]: 
+          - text: Rules
+      - generic [ref=e415]:
+        - generic [ref=e416]:
+          - generic [ref=e417]: 
+          - text: Supabase
+        - button "Login" [ref=e418] [cursor=pointer]
+        - text: 
+    - text:   
+  - main [ref=e24]:
+    - generic [ref=e419]:
+      - generic [ref=e420]:
+        - generic [ref=e421]:
+          - generic [ref=e422]: 
+          - heading "Tournament History" [level=1] [ref=e424]
+        - paragraph [ref=e425]: Past champions and brackets
+      - generic [ref=e426]:
+        - generic [ref=e427]: 
+        - heading "History Locked" [level=3] [ref=e428]
+        - paragraph [ref=e429]: Please sign in to view past tournament champions and match brackets.
+        - button " Sign In" [ref=e430] [cursor=pointer]:
+          - generic [ref=e431]: 
+          - text: Sign In
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e433]: Premium Snooker Tournament Manager & Rulebook

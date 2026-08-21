@@ -1,0 +1,38 @@
+- generic [ref=e1]:
+  - generic [ref=e6]:
+    - navigation [ref=e7]:
+      - generic [ref=e79]:
+        - generic [ref=e80] [cursor=pointer]: Snooker Manager
+        - generic [ref=e83]:
+          - generic [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]: 
+            - text: Home
+          - generic [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]: 
+            - text: History
+          - generic [ref=e88] [cursor=pointer]:
+            - generic [ref=e89]: 
+            - text: Rules
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]: 
+            - text: Supabase
+          - button "Login" [ref=e93] [cursor=pointer]
+          - text: 
+      - text:   
+    - main [ref=e24]:
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97] [cursor=pointer]
+          - heading "Manager Login" [level=2] [ref=e98]
+          - paragraph [ref=e99]: Sign in to manage tournaments
+        - generic [ref=e100]:
+          - textbox "Admin Email" [ref=e101]
+          - textbox "Password" [ref=e102]
+          - button "Login" [active] [ref=e103] [cursor=pointer]
+          - paragraph [ref=e104]: Don't have an account? Register
+    - contentinfo [ref=e41]:
+      - paragraph [ref=e106]: Premium Snooker Tournament Manager & Rulebook
+  - generic [ref=e108]:
+    - generic [ref=e109]: 
+    - generic [ref=e110]: Please enter email and password

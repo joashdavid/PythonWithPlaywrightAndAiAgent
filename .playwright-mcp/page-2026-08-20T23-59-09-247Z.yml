@@ -1,0 +1,62 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e1174]:
+      - generic [ref=e1175] [cursor=pointer]: Snooker Manager
+      - generic [ref=e1178]:
+        - generic [ref=e1179] [cursor=pointer]:
+          - generic [ref=e1180]: 
+          - text: Home
+        - generic [ref=e1181] [cursor=pointer]:
+          - generic [ref=e1182]: 
+          - text: Players
+        - generic [ref=e1183] [cursor=pointer]:
+          - generic [ref=e1184]: 
+          - text: Teams
+        - generic [ref=e1185] [cursor=pointer]:
+          - generic [ref=e1186]: 
+          - text: Tournament
+        - generic [ref=e1187] [cursor=pointer]:
+          - generic [ref=e1188]: 
+          - text: History
+        - generic [ref=e1189] [cursor=pointer]:
+          - generic [ref=e1190]: 
+          - text: Rules
+        - generic [ref=e1191] [cursor=pointer]:
+          - generic [ref=e1192]: 
+          - text: My Games
+        - generic [ref=e1193] [cursor=pointer]:
+          - generic [ref=e1194]: 
+          - text: Admin
+      - generic [ref=e1195]:
+        - generic [ref=e1196]:
+          - generic [ref=e1197]: 
+          - text: Supabase
+        - button "Logout" [ref=e1198] [cursor=pointer]
+        - text: 
+    - text:        
+  - main [ref=e24]:
+    - generic [ref=e1199]:
+      - generic [ref=e1200]:
+        - generic [ref=e1201]:
+          - generic [ref=e1202]: 
+          - heading "Admin Dashboard" [level=1] [ref=e1204]
+        - paragraph [ref=e1205]: Manage tournament data securely
+      - generic [ref=e1206]:
+        - generic [ref=e1207] [cursor=pointer]:
+          - generic [ref=e1208]: 
+          - heading "Manage Players" [level=3] [ref=e1209]
+          - paragraph [ref=e1210]: Add, edit, or delete players.
+        - generic [ref=e1211] [cursor=pointer]:
+          - generic [ref=e1212]: 
+          - heading "Manage Teams" [level=3] [ref=e1213]
+          - paragraph [ref=e1214]: Create and organize teams.
+        - generic [ref=e1215] [cursor=pointer]:
+          - generic [ref=e1216]: 
+          - heading "Manage Tournaments" [level=3] [ref=e1217]
+          - paragraph [ref=e1218]: Start brackets and input scores.
+        - generic [ref=e1219] [cursor=pointer]:
+          - generic [ref=e1220]: 
+          - heading "View History" [level=3] [ref=e1221]
+          - paragraph [ref=e1222]: Review past champions and tournaments.
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e1224]: Premium Snooker Tournament Manager & Rulebook

@@ -1,0 +1,152 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e999]:
+      - generic [ref=e1000] [cursor=pointer]: Snooker Manager
+      - generic [ref=e1003]:
+        - generic [ref=e1004] [cursor=pointer]:
+          - generic [ref=e1005]: 
+          - text: Home
+        - generic [ref=e1006] [cursor=pointer]:
+          - generic [ref=e1007]: 
+          - text: Players
+        - generic [ref=e1008] [cursor=pointer]:
+          - generic [ref=e1009]: 
+          - text: Teams
+        - generic [ref=e1010] [cursor=pointer]:
+          - generic [ref=e1011]: 
+          - text: Tournament
+        - generic [ref=e1012] [cursor=pointer]:
+          - generic [ref=e1013]: 
+          - text: History
+        - generic [ref=e1014] [cursor=pointer]:
+          - generic [ref=e1015]: 
+          - text: Rules
+        - generic [ref=e1016] [cursor=pointer]:
+          - generic [ref=e1017]: 
+          - text: My Games
+        - generic [ref=e1018] [cursor=pointer]:
+          - generic [ref=e1019]: 
+          - text: Admin
+      - generic [ref=e1020]:
+        - generic [ref=e1021]:
+          - generic [ref=e1022]: 
+          - text: Supabase
+        - button "Logout" [ref=e1023] [cursor=pointer]
+        - text: 
+    - text:        
+  - main [ref=e24]:
+    - generic [ref=e1024]:
+      - heading "RULEBOOK" [level=1] [ref=e1025]
+      - paragraph [ref=e1026]: SNOOKER & 8-BALL POOL
+      - paragraph [ref=e1027]: Master the table. Know the rules. Play the game.
+    - generic [ref=e1028]:
+      - generic [ref=e1029] [cursor=pointer]:
+        - heading "SNOOKER" [level=2] [ref=e1031]
+        - paragraph [ref=e1032]: Learn the rules
+      - generic [ref=e1033] [cursor=pointer]:
+        - generic [ref=e1034]: "8"
+        - heading "8-BALL POOL" [level=2] [ref=e1036]
+        - paragraph [ref=e1037]: Learn the rules
+    - textbox "Search rules..." [ref=e1039]
+    - generic [ref=e1041]:
+      - generic [ref=e1042]:
+        - button "01 01 — Objective +" [ref=e1043] [cursor=pointer]:
+          - generic [ref=e1044]:
+            - generic [ref=e1045]: "01"
+            - heading "01 — Objective" [level=3] [ref=e1046]
+          - generic [ref=e1047]: +
+        - paragraph [ref=e1048]: The goal is to pocket all of your designated balls (solids 1-7 or stripes 9-15), and then legally pocket the 8-ball to win the game.
+      - generic [ref=e1049]:
+        - button "02 02 — Equipment +" [ref=e1050] [cursor=pointer]:
+          - generic [ref=e1051]:
+            - generic [ref=e1052]: "02"
+            - heading "02 — Equipment" [level=3] [ref=e1053]
+          - generic [ref=e1054]: +
+        - paragraph [ref=e1055]: "Played on a standard pool table with 16 balls: one white cue ball, seven solid-colored balls (1-7), seven striped balls (9-15), and one black 8-ball."
+      - generic [ref=e1056]:
+        - button "03 03 — Rack Setup +" [ref=e1057] [cursor=pointer]:
+          - generic [ref=e1058]:
+            - generic [ref=e1059]: "03"
+            - heading "03 — Rack Setup" [level=3] [ref=e1060]
+          - generic [ref=e1061]: +
+        - paragraph [ref=e1062]: The 15 balls are racked in a triangle. The 8-ball must be in the center, a solid at the top corner, and a stripe in the other corner.
+      - generic [ref=e1063]:
+        - button "04 04 — Break Shot +" [ref=e1064] [cursor=pointer]:
+          - generic [ref=e1065]:
+            - generic [ref=e1066]: "04"
+            - heading "04 — Break Shot" [level=3] [ref=e1067]
+          - generic [ref=e1068]: +
+        - paragraph [ref=e1069]: The first player breaks the rack. To be a legal break, at least four balls must hit the cushions, or a ball must be pocketed.
+      - generic [ref=e1070]:
+        - button "05 05 — Solids and Stripes +" [ref=e1071] [cursor=pointer]:
+          - generic [ref=e1072]:
+            - generic [ref=e1073]: "05"
+            - heading "05 — Solids and Stripes" [level=3] [ref=e1074]
+          - generic [ref=e1075]: +
+        - paragraph [ref=e1076]: "The table is \"open\" after the break. When a player legally pockets a ball (except the 8-ball), they claim that group: solids (1-7) or stripes (9-15)."
+      - generic [ref=e1077]:
+        - button "06 06 — Legal Shots +" [ref=e1078] [cursor=pointer]:
+          - generic [ref=e1079]:
+            - generic [ref=e1080]: "06"
+            - heading "06 — Legal Shots" [level=3] [ref=e1081]
+          - generic [ref=e1082]: +
+        - paragraph [ref=e1083]: The cue ball must strike one of your own balls first. After contact, a ball must be pocketed, or the cue ball/any object ball must hit a cushion.
+      - generic [ref=e1084]:
+        - button "07 07 — Fouls +" [ref=e1085] [cursor=pointer]:
+          - generic [ref=e1086]:
+            - generic [ref=e1087]: "07"
+            - heading "07 — Fouls" [level=3] [ref=e1088]
+          - generic [ref=e1089]: +
+        - paragraph [ref=e1090]: Common fouls include hitting the opponent's ball first, not hitting any ball, or potting the cue ball. The opponent gets "ball in hand" (can place the cue ball anywhere on the table).
+      - generic [ref=e1091]:
+        - button "08 08 — Scratch +" [ref=e1092] [cursor=pointer]:
+          - generic [ref=e1093]:
+            - generic [ref=e1094]: "08"
+            - heading "08 — Scratch" [level=3] [ref=e1095]
+          - generic [ref=e1096]: +
+        - paragraph [ref=e1097]: A scratch occurs when the cue ball is pocketed. This is a foul, resulting in ball in hand for the opponent.
+      - generic [ref=e1098]:
+        - button "09 09 — Calling the 8-Ball +" [ref=e1099] [cursor=pointer]:
+          - generic [ref=e1100]:
+            - generic [ref=e1101]: "09"
+            - heading "09 — Calling the 8-Ball" [level=3] [ref=e1102]
+          - generic [ref=e1103]: +
+        - paragraph [ref=e1104]: When shooting at the 8-ball, you must "call" which pocket you intend to pot it in. If it goes into a different pocket, you lose the game.
+      - generic [ref=e1105]:
+        - button "10 10 — Winning the Game +" [ref=e1106] [cursor=pointer]:
+          - generic [ref=e1107]:
+            - generic [ref=e1108]: "10"
+            - heading "10 — Winning the Game" [level=3] [ref=e1109]
+          - generic [ref=e1110]: +
+        - paragraph [ref=e1111]: You win by pocketing the 8-ball in the called pocket, after all your designated balls (solids or stripes) have been cleared.
+      - generic [ref=e1112]:
+        - button "11 11 — Losing the Game +" [ref=e1113] [cursor=pointer]:
+          - generic [ref=e1114]:
+            - generic [ref=e1115]: "11"
+            - heading "11 — Losing the Game" [level=3] [ref=e1116]
+          - generic [ref=e1117]: +
+        - paragraph [ref=e1118]: You lose if you pot the 8-ball before clearing your group, pot it in the wrong pocket, or scratch (pot the cue ball) while shooting the 8-ball.
+      - generic [ref=e1119]:
+        - button "12 12 — Ball Values Visual +" [ref=e1120] [cursor=pointer]:
+          - generic [ref=e1121]:
+            - generic [ref=e1122]: "12"
+            - heading "12 — Ball Values Visual" [level=3] [ref=e1123]
+          - generic [ref=e1124]: +
+        - generic [ref=e1125]:
+          - generic [ref=e1126]: "1"
+          - generic [ref=e1129]: "2"
+          - generic [ref=e1132]: "3"
+          - generic [ref=e1135]: "4"
+          - generic [ref=e1138]: "5"
+          - generic [ref=e1141]: "6"
+          - generic [ref=e1144]: "7"
+          - generic [ref=e1147]: "8"
+          - generic [ref=e1150]: "9"
+          - generic [ref=e1153]: "10"
+          - generic [ref=e1156]: "11"
+          - generic [ref=e1159]: "12"
+          - generic [ref=e1162]: "13"
+          - generic [ref=e1165]: "14"
+          - generic [ref=e1168]: "15"
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e1172]: Premium Snooker Tournament Manager & Rulebook

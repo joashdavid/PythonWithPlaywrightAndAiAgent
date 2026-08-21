@@ -1,0 +1,69 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e1226]:
+      - generic [ref=e1227] [cursor=pointer]: Snooker Manager
+      - generic [ref=e1230]:
+        - generic [ref=e1231] [cursor=pointer]:
+          - generic [ref=e1232]: 
+          - text: Home
+        - generic [ref=e1233] [cursor=pointer]:
+          - generic [ref=e1234]: 
+          - text: Players
+        - generic [ref=e1235] [cursor=pointer]:
+          - generic [ref=e1236]: 
+          - text: Teams
+        - generic [ref=e1237] [cursor=pointer]:
+          - generic [ref=e1238]: 
+          - text: Tournament
+        - generic [ref=e1239] [cursor=pointer]:
+          - generic [ref=e1240]: 
+          - text: History
+        - generic [ref=e1241] [cursor=pointer]:
+          - generic [ref=e1242]: 
+          - text: Rules
+        - generic [ref=e1243] [cursor=pointer]:
+          - generic [ref=e1244]: 
+          - text: My Games
+        - generic [ref=e1245] [cursor=pointer]:
+          - generic [ref=e1246]: 
+          - text: Admin
+      - generic [ref=e1247]:
+        - generic [ref=e1248]:
+          - generic [ref=e1249]: 
+          - text: Supabase
+        - button "Logout" [ref=e1250] [cursor=pointer]
+        - text: 
+    - text:        
+  - main [ref=e24]:
+    - generic [ref=e1251]:
+      - generic [ref=e1252]:
+        - generic [ref=e1253]:
+          - generic [ref=e1254]: 
+          - heading "Tournament History" [level=1] [ref=e1256]
+        - paragraph [ref=e1257]: 1 completed tournaments
+      - generic [ref=e1259]:
+        - generic [ref=e1260]:
+          - generic [ref=e1261]:
+            - heading "Championship 2026" [level=3] [ref=e1262]
+            - paragraph [ref=e1263]: August 21, 2026
+          - generic [ref=e1264]:
+            - generic [ref=e1265]: Teams / Doubles
+            - generic [ref=e1266]:
+              - paragraph [ref=e1267]: Matches
+              - paragraph [ref=e1268]: "3"
+            - generic [ref=e1269]:
+              - paragraph [ref=e1270]: Players
+              - paragraph [ref=e1271]: "8"
+        - generic [ref=e1272]:
+          - generic [ref=e1273]:
+            - paragraph [ref=e1274]:
+              - generic [ref=e1275]: 
+              - text: Champions
+            - paragraph [ref=e1276]: Team 1
+            - paragraph [ref=e1277]: Joash B + Vikash Denzil
+          - generic [ref=e1278]:
+            - paragraph [ref=e1279]: Runner Up
+            - paragraph [ref=e1280]: Team 4
+            - paragraph [ref=e1281]: Nitesh Reddy + Sushant
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e1283]: Premium Snooker Tournament Manager & Rulebook

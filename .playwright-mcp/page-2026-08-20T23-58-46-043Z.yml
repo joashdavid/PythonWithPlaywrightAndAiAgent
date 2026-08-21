@@ -1,0 +1,121 @@
+- generic [ref=e1]:
+  - generic [ref=e6]:
+    - navigation [ref=e7]:
+      - generic [ref=e761]:
+        - generic [ref=e762] [cursor=pointer]: Snooker Manager
+        - generic [ref=e765]:
+          - generic [ref=e766] [cursor=pointer]:
+            - generic [ref=e767]: 
+            - text: Home
+          - generic [ref=e768] [cursor=pointer]:
+            - generic [ref=e769]: 
+            - text: Players
+          - generic [ref=e770] [cursor=pointer]:
+            - generic [ref=e771]: 
+            - text: Teams
+          - generic [ref=e772] [cursor=pointer]:
+            - generic [ref=e773]: 
+            - text: Tournament
+          - generic [ref=e774] [cursor=pointer]:
+            - generic [ref=e775]: 
+            - text: History
+          - generic [ref=e776] [cursor=pointer]:
+            - generic [ref=e777]: 
+            - text: Rules
+          - generic [ref=e778] [cursor=pointer]:
+            - generic [ref=e779]: 
+            - text: My Games
+          - generic [ref=e780] [cursor=pointer]:
+            - generic [ref=e781]: 
+            - text: Admin
+        - generic [ref=e782]:
+          - generic [ref=e783]:
+            - generic [ref=e784]: 
+            - text: Supabase
+          - button "Logout" [ref=e785] [cursor=pointer]
+          - text: 
+      - text:        
+    - main [ref=e24]:
+      - generic [ref=e786]:
+        - generic [ref=e787]:
+          - generic [ref=e788]:
+            - generic [ref=e789]: 
+            - heading "My Games" [level=1] [ref=e791]
+          - paragraph [ref=e792]: Welcome back, joashdavid7
+        - generic [ref=e793]:
+          - generic [ref=e794]:
+            - generic [ref=e795]: 
+            - paragraph [ref=e796]: "0"
+            - paragraph [ref=e797]: Games Played
+          - generic [ref=e798]:
+            - generic [ref=e799]: 
+            - paragraph [ref=e800]: "0"
+            - paragraph [ref=e801]: Wins
+          - generic [ref=e802]:
+            - generic [ref=e803]: 
+            - paragraph [ref=e804]: "0"
+            - paragraph [ref=e805]: Losses
+          - generic [ref=e806]:
+            - generic [ref=e807]: "%"
+            - paragraph [ref=e808]: 0.0%
+            - paragraph [ref=e809]: Win Rate
+        - generic [ref=e810]:
+          - heading "My Game History" [level=3] [ref=e811]
+          - button "+ Record Game" [ref=e812] [cursor=pointer]:
+            - generic [ref=e813]: +
+            - text: Record Game
+        - generic [ref=e814]:
+          - generic [ref=e815]: 
+          - paragraph [ref=e816]: No games recorded yet.
+          - paragraph [ref=e817]: Start tracking your personal Snooker and 8-Ball games.
+          - button "+ Record Your First Game" [ref=e818] [cursor=pointer]:
+            - generic [ref=e819]: +
+            - text: Record Your First Game
+    - contentinfo [ref=e41]:
+      - paragraph [ref=e821]: Premium Snooker Tournament Manager & Rulebook
+  - generic [ref=e822]:
+    - generic [ref=e823]:
+      - generic [ref=e824]:
+        - heading "Record Game" [level=3] [ref=e825]
+        - paragraph [ref=e826]: Log your private match
+      - button "" [ref=e827] [cursor=pointer]
+    - generic [ref=e829]:
+      - generic [ref=e830]:
+        - generic [ref=e831]:
+          - generic [ref=e832]: Game Type
+          - combobox [ref=e833]:
+            - option "Snooker" [selected]
+            - option "8-Ball Pool"
+        - generic [ref=e834]:
+          - generic [ref=e835]: Match Type
+          - combobox [ref=e836]:
+            - option "1 vs 1" [selected]
+            - option "Team vs Team"
+      - generic [ref=e837]:
+        - generic [ref=e838]: Opponent Name
+        - textbox "e.g. Rahul" [ref=e839]
+      - text:  +  +
+      - generic [ref=e840]:
+        - generic [ref=e841]:
+          - generic [ref=e842]: Result
+          - combobox [ref=e843]:
+            - option "I Won" [selected]
+            - option "I Lost"
+            - option "Draw"
+        - generic [ref=e844]:
+          - generic [ref=e845]: Date
+          - textbox [ref=e846]: 2026-08-20
+      - generic [ref=e847]:
+        - generic [ref=e848]:
+          - generic [ref=e849]: My Score
+          - spinbutton [ref=e850]: "0"
+        - generic [ref=e851]:
+          - generic [ref=e852]: Opponent Score
+          - spinbutton [ref=e853]: "0"
+      - generic [ref=e854]:
+        - generic [ref=e855]: Notes
+        - textbox "Optional notes..." [ref=e856]
+      - button "Save Game" [active] [ref=e857] [cursor=pointer]
+  - generic [ref=e858]:
+    - generic [ref=e859]: 
+    - generic [ref=e860]: Opponent name required

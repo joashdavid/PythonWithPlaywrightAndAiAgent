@@ -1,0 +1,74 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e1066]:
+      - generic [ref=e1067] [cursor=pointer]: Snooker Manager
+      - generic [ref=e1070]:
+        - generic [ref=e1071] [cursor=pointer]:
+          - generic [ref=e1072]: 
+          - text: Home
+        - generic [ref=e1073] [cursor=pointer]:
+          - generic [ref=e1074]: 
+          - text: Players
+        - generic [ref=e1075] [cursor=pointer]:
+          - generic [ref=e1076]: 
+          - text: Teams
+        - generic [ref=e1077] [cursor=pointer]:
+          - generic [ref=e1078]: 
+          - text: Tournament
+        - generic [ref=e1079] [cursor=pointer]:
+          - generic [ref=e1080]: 
+          - text: History
+        - generic [ref=e1081] [cursor=pointer]:
+          - generic [ref=e1082]: 
+          - text: Rules
+        - generic [ref=e1083] [cursor=pointer]:
+          - generic [ref=e1084]: 
+          - text: My Games
+        - generic [ref=e1085] [cursor=pointer]:
+          - generic [ref=e1086]: 
+          - text: Admin
+      - generic [ref=e1087]:
+        - generic [ref=e1088]:
+          - generic [ref=e1089]: 
+          - text: Supabase
+        - button "Logout" [ref=e1090] [cursor=pointer]
+        - text: 
+    - text:        
+  - main [ref=e24]:
+    - generic [ref=e1091]:
+      - generic [ref=e1092]:
+        - generic [ref=e1093]:
+          - generic [ref=e1094]: 
+          - heading "My Games" [level=1] [ref=e1096]
+        - paragraph [ref=e1097]: Welcome back, joashdavid7
+      - generic [ref=e1098]:
+        - generic [ref=e1099]:
+          - generic [ref=e1100]: 
+          - paragraph [ref=e1101]: "0"
+          - paragraph [ref=e1102]: Games Played
+        - generic [ref=e1103]:
+          - generic [ref=e1104]: 
+          - paragraph [ref=e1105]: "0"
+          - paragraph [ref=e1106]: Wins
+        - generic [ref=e1107]:
+          - generic [ref=e1108]: 
+          - paragraph [ref=e1109]: "0"
+          - paragraph [ref=e1110]: Losses
+        - generic [ref=e1111]:
+          - generic [ref=e1112]: "%"
+          - paragraph [ref=e1113]: 0.0%
+          - paragraph [ref=e1114]: Win Rate
+      - generic [ref=e1115]:
+        - heading "My Game History" [level=3] [ref=e1116]
+        - button "+ Record Game" [ref=e1117] [cursor=pointer]:
+          - generic [ref=e1118]: +
+          - text: Record Game
+      - generic [ref=e1119]:
+        - generic [ref=e1120]: 
+        - paragraph [ref=e1121]: No games recorded yet.
+        - paragraph [ref=e1122]: Start tracking your personal Snooker and 8-Ball games.
+        - button "+ Record Your First Game" [ref=e1123] [cursor=pointer]:
+          - generic [ref=e1124]: +
+          - text: Record Your First Game
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e1126]: Premium Snooker Tournament Manager & Rulebook

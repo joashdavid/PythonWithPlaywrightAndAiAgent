@@ -1,0 +1,116 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e871]:
+      - generic [ref=e872] [cursor=pointer]: Snooker Manager
+      - generic [ref=e875]:
+        - generic [ref=e876] [cursor=pointer]:
+          - generic [ref=e877]: 
+          - text: Home
+        - generic [ref=e878] [cursor=pointer]:
+          - generic [ref=e879]: 
+          - text: Players
+        - generic [ref=e880] [cursor=pointer]:
+          - generic [ref=e881]: 
+          - text: Teams
+        - generic [ref=e882] [cursor=pointer]:
+          - generic [ref=e883]: 
+          - text: Tournament
+        - generic [ref=e884] [cursor=pointer]:
+          - generic [ref=e885]: 
+          - text: History
+        - generic [ref=e886] [cursor=pointer]:
+          - generic [ref=e887]: 
+          - text: Rules
+        - generic [ref=e888] [cursor=pointer]:
+          - generic [ref=e889]: 
+          - text: My Games
+        - generic [ref=e890] [cursor=pointer]:
+          - generic [ref=e891]: 
+          - text: Admin
+      - generic [ref=e892]:
+        - generic [ref=e893]:
+          - generic [ref=e894]: 
+          - text: Supabase
+        - button "Logout" [ref=e895] [cursor=pointer]
+        - text: 
+    - text:        
+  - main [ref=e24]:
+    - generic [ref=e896]:
+      - generic [ref=e897]:
+        - generic [ref=e898]:
+          - generic [ref=e899]: 
+          - heading "Teams" [level=1] [ref=e901]
+        - paragraph [ref=e902]: Create teams for doubles play
+      - generic [ref=e903]:
+        - heading "Manual Creation" [level=3] [ref=e904]
+        - paragraph [ref=e905]: Select two players to form a team.
+        - generic [ref=e906]:
+          - generic [ref=e907]:
+            - generic [ref=e908]: Player 1
+            - combobox [ref=e909]:
+              - option "-- Select --" [selected]
+              - option "Joash B"
+              - option "Vikash Denzil"
+              - option "Nitesh Reddy"
+              - option "Dennis G"
+              - option "Cyril Lucas Samuel"
+              - option "Josh"
+              - option "Sushant"
+              - option "Jude"
+          - generic [ref=e910]:
+            - generic [ref=e911]: Player 2
+            - combobox [ref=e912]:
+              - option "-- Select --" [selected]
+              - option "Joash B"
+              - option "Vikash Denzil"
+              - option "Nitesh Reddy"
+              - option "Dennis G"
+              - option "Cyril Lucas Samuel"
+              - option "Josh"
+              - option "Sushant"
+              - option "Jude"
+        - button "+ Create Team" [ref=e913] [cursor=pointer]:
+          - generic [ref=e914]: +
+          - text: Create Team
+      - generic [ref=e915]:
+        - heading "Random Generation" [level=3] [ref=e916]
+        - paragraph [ref=e917]: Auto-generate teams.
+        - generic [ref=e918]:
+          - generic [ref=e919]:
+            - generic [ref=e920]: Select Player
+            - combobox [ref=e921]:
+              - option "-- Choose a player --" [selected]
+              - option "Joash B"
+              - option "Vikash Denzil"
+              - option "Nitesh Reddy"
+              - option "Dennis G"
+              - option "Cyril Lucas Samuel"
+              - option "Josh"
+              - option "Sushant"
+              - option "Jude"
+          - button " Random Opponent" [ref=e923] [cursor=pointer]:
+            - generic [ref=e924]: 
+            - text: Random Opponent
+        - button " Generate All Teams" [ref=e926] [cursor=pointer]:
+          - generic [ref=e927]: 
+          - text: Generate All Teams
+        - generic [ref=e928]:
+          - paragraph [ref=e929]: Available Players (8)
+          - generic [ref=e930]:
+            - generic [ref=e931]: Joash B
+            - generic [ref=e933]: Vikash Denzil
+            - generic [ref=e935]: Nitesh Reddy
+            - generic [ref=e937]: Dennis G
+            - generic [ref=e939]: Cyril Lucas Samuel
+            - generic [ref=e941]: Josh
+            - generic [ref=e943]: Sushant
+            - generic [ref=e945]: Jude
+      - generic [ref=e947]:
+        - generic [ref=e948]: 
+        - paragraph [ref=e949]: No teams created yet
+        - paragraph [ref=e950]: Create teams manually or use random generation
+        - button " Or Start a Singles Tournament" [ref=e951] [cursor=pointer]:
+          - generic [ref=e952]: 
+          - text: Or Start a Singles Tournament
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e954]: Premium Snooker Tournament Manager & Rulebook

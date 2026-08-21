@@ -1,0 +1,101 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e956]:
+      - generic [ref=e957] [cursor=pointer]: Snooker Manager
+      - generic [ref=e960]:
+        - generic [ref=e961] [cursor=pointer]:
+          - generic [ref=e962]: 
+          - text: Home
+        - generic [ref=e963] [cursor=pointer]:
+          - generic [ref=e964]: 
+          - text: Players
+        - generic [ref=e965] [cursor=pointer]:
+          - generic [ref=e966]: 
+          - text: Teams
+        - generic [ref=e967] [cursor=pointer]:
+          - generic [ref=e968]: 
+          - text: Tournament
+        - generic [ref=e969] [cursor=pointer]:
+          - generic [ref=e970]: 
+          - text: History
+        - generic [ref=e971] [cursor=pointer]:
+          - generic [ref=e972]: 
+          - text: Rules
+        - generic [ref=e973] [cursor=pointer]:
+          - generic [ref=e974]: 
+          - text: My Games
+        - generic [ref=e975] [cursor=pointer]:
+          - generic [ref=e976]: 
+          - text: Admin
+      - generic [ref=e977]:
+        - generic [ref=e978]:
+          - generic [ref=e979]: 
+          - text: Supabase
+        - button "Logout" [ref=e980] [cursor=pointer]
+        - text: 
+    - text:        
+  - main [ref=e24]:
+    - generic [ref=e981]:
+      - generic [ref=e982]:
+        - generic [ref=e983]:
+          - generic [ref=e984]: 
+          - heading "Tournament" [level=1] [ref=e986]
+        - paragraph [ref=e987]: Championship 2026
+      - generic [ref=e989]:
+        - generic [ref=e990]: 
+        - paragraph [ref=e991]: Tournament Champions
+        - generic [ref=e992]: Teams / Doubles
+        - heading "Team 1" [level=2] [ref=e993]
+        - paragraph [ref=e994]: Joash B + Vikash Denzil
+        - paragraph [ref=e995]: Congratulations!
+        - button " Start New Tournament" [ref=e996] [cursor=pointer]:
+          - generic [ref=e997]: 
+          - text: Start New Tournament
+      - generic [ref=e999]:
+        - generic [ref=e1000]:
+          - heading "Semi Finals" [level=4] [ref=e1001]
+          - generic [ref=e1002]:
+            - generic [ref=e1003]:
+              - generic [ref=e1004]:
+                - generic [ref=e1005]: Semi Finals
+                - generic [ref=e1006]: 
+              - generic [ref=e1008]:
+                - generic [ref=e1009]:
+                  - generic [ref=e1010]: Joash B + Vikash Denzil
+                  - generic [ref=e1013]: "10"
+                - generic [ref=e1014]:
+                  - generic [ref=e1015]: Josh + Dennis G
+                  - generic [ref=e1018]: "0"
+            - generic [ref=e1019]:
+              - generic [ref=e1020]:
+                - generic [ref=e1021]: Semi Finals
+                - generic [ref=e1022]: 
+              - generic [ref=e1024]:
+                - generic [ref=e1025]:
+                  - generic [ref=e1026]: Nitesh Reddy + Sushant
+                  - generic [ref=e1029]: "1"
+                - generic [ref=e1030]:
+                  - generic [ref=e1031]: Jude + Cyril Lucas Samuel
+                  - generic [ref=e1034]: "0"
+        - generic [ref=e1035]: 
+        - generic [ref=e1037]:
+          - heading "Final" [level=4] [ref=e1038]
+          - generic [ref=e1040]:
+            - generic [ref=e1041]:
+              - generic [ref=e1042]: Final
+              - generic [ref=e1043]: 
+            - generic [ref=e1045]:
+              - generic [ref=e1046]:
+                - generic [ref=e1047]: Joash B + Vikash Denzil
+                - generic [ref=e1050]: "10"
+              - generic [ref=e1051]:
+                - generic [ref=e1052]: Nitesh Reddy + Sushant
+                - generic [ref=e1055]: "0"
+        - generic [ref=e1056]: 
+        - generic [ref=e1058]:
+          - heading "Champion" [level=4] [ref=e1059]
+          - generic [ref=e1060]:
+            - generic [ref=e1061]: 
+            - paragraph [ref=e1062]: Joash B + Vikash Denzil
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e1064]: Premium Snooker Tournament Manager & Rulebook
