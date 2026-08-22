@@ -47,3 +47,17 @@ def test_player_delete_can_be_cancelled(authenticated_page: Page) -> None:
     expect(authenticated_page.get_by_role("heading", name="Delete Player?")).to_be_visible()
     authenticated_page.get_by_role("button", name="Cancel").click()
     expect(authenticated_page.get_by_role("heading", name=player_name)).to_be_visible()
+
+
+def test_player_add_player_details(authenticated_page: Page) -> None:
+    players = PlayersPage(authenticated_page)
+    players.open()
+    players.add_player()
+    players.fill_player(VALIDATION_PLAYER.first_name, VALIDATION_PLAYER.last_name, VALIDATION_PLAYER.age)
+    players.save()
+
+def test_player_delete_newly_added_player_details(authenticated_page: Page) -> None:
+    players = PlayersPage(authenticated_page)
+    players.open()
+    players.delete_player_detail(VALIDATION_PLAYER.first_name)
+    

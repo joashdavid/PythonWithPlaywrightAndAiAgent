@@ -1,0 +1,47 @@
+- generic [ref=e6]:
+  - navigation [ref=e7]:
+    - generic [ref=e79]:
+      - generic [ref=e80] [cursor=pointer]: Snooker Manager
+      - generic [ref=e83]:
+        - generic [ref=e84] [cursor=pointer]:
+          - generic [ref=e85]: 
+          - text: Home
+        - generic [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: 
+          - text: History
+        - generic [ref=e88] [cursor=pointer]:
+          - generic [ref=e89]: 
+          - text: Rules
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - generic [ref=e92]: 
+          - text: Supabase
+        - button "Login" [ref=e93] [cursor=pointer]
+        - text: 
+    - text:   
+  - main [ref=e24]:
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97] [cursor=pointer]
+        - heading "Manager Login" [level=2] [ref=e98]
+        - paragraph [ref=e99]: Sign in to manage tournaments
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - generic [ref=e102]: Email
+          - textbox "Admin Email" [ref=e103]
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - generic [ref=e106]: Password
+            - generic [ref=e107] [cursor=pointer]: Forgot Password?
+          - generic [ref=e108]:
+            - textbox "Password" [ref=e109]
+            - button "Show password" [ref=e110] [cursor=pointer]:
+              - generic [ref=e111]: 
+        - button "Sign In" [ref=e112] [cursor=pointer]
+        - generic [ref=e113]: OR
+        - button " Continue with Google" [ref=e117] [cursor=pointer]:
+          - generic [ref=e118]: 
+          - text: Continue with Google
+        - paragraph [ref=e119]: Don't have an account? Register
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e121]: Premium Snooker Tournament Manager & Rulebook

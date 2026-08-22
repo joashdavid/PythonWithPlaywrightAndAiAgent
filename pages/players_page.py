@@ -42,3 +42,15 @@ class PlayersPage(BasePage):
         expect(self.page.get_by_role("button", name="View").first).to_be_visible()
         expect(self.page.get_by_role("button", name="Edit").first).to_be_visible()
         expect(self.page.get_by_role("button", name="Delete").first).to_be_visible()
+
+    def delete_player_detail(self,first_name: str) -> None:
+        player_heading = self.page.get_by_role(
+            "heading", name=re.compile(rf"^{re.escape(first_name)}(?:\s|$)")
+        ).first
+        player_card = player_heading.locator(
+            "xpath=ancestor::div[.//button[normalize-space()='Delete']][1]"
+        )
+        player_card.get_by_role("button", name="Delete").click()
+        self.page.get_by_role("heading", name="Delete Player?").locator("..").get_by_role(
+            "button", name="Delete"
+        ).click()

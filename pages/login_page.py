@@ -22,14 +22,16 @@ class LoginPage(BasePage):
         self.page.get_by_role("textbox", name=self.password_field).fill(
             required_credential("TEST_PASSWORD")
         )
-        self.page.get_by_role("main").get_by_role("button", name="Login").click()
+        self.page.get_by_role("main").get_by_role("button", name="Sign In").click()
 
     def submit(self) -> None:
-        self.page.get_by_role("main").get_by_role("button", name="Login").click()
+        self.page.get_by_role("main").get_by_role("button", name="Sign In").click()
 
     def expect_login_error(self, message: str) -> None:
         expect(self.page.get_by_text(message, exact=True)).to_be_visible()
 
     def expect_authenticated(self) -> None:
         self.expect_route("home")
-        expect(self.page.get_by_role("button", name="Logout")).to_be_visible()
+        logout = self.page.get_by_role("button", name="Logout")
+        account_menu = self.page.get_by_role("navigation").get_by_role("button")
+        expect(logout.or_(account_menu)).to_be_visible()

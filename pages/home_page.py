@@ -29,4 +29,11 @@ class HomePage(BasePage):
         expect(champion_card.or_(no_champion_state)).to_be_visible()
 
     def logout(self) -> None:
+        logout = self.page.get_by_role("button", name="Logout")
+        if logout.is_visible():
+            logout.click()
+            return
+
+        account_menu = self.page.get_by_role("navigation").get_by_role("button")
+        account_menu.click()
         self.page.get_by_role("button", name="Logout").click()
