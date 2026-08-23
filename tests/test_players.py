@@ -4,6 +4,7 @@ from playwright.sync_api import Page, expect
 
 from pages.players_page import PlayersPage
 from utils.test_data import VALIDATION_PLAYER
+from database.repositories.players_repository import PlayersRepository
 
 
 def test_players_page_displays_player_cards(authenticated_page: Page) -> None:
@@ -55,9 +56,16 @@ def test_player_add_player_details(authenticated_page: Page) -> None:
     players.add_player()
     players.fill_player(VALIDATION_PLAYER.first_name, VALIDATION_PLAYER.last_name, VALIDATION_PLAYER.age)
     players.save()
+    # Verify that the player was added successfully in database
+    players_repo = PlayersRepository()
+    player = players_repo.get_player_by_first_name(VALIDATION_PLAYER.first_name)
+    assert player is not None, "Player was not added to the database"
 
 def test_player_delete_newly_added_player_details(authenticated_page: Page) -> None:
     players = PlayersPage(authenticated_page)
     players.open()
     players.delete_player_detail(VALIDATION_PLAYER.first_name)
-    
+    # Verify that the player was deleted successfully in database
+    players_repo = PlayersRepository()
+    player = players_repo.get_player_by_first_name(VALIDATION_PLAYER.first_name)
+    assert player is None, "Player was not deleted from the database"

@@ -2,7 +2,7 @@ import re
 
 import pytest
 from playwright.sync_api import Page, expect
-
+import subprocess
 from pages.home_page import HomePage
 from pages.login_page import LoginPage
 from utils.config import BASE_URL
@@ -23,3 +23,16 @@ def public_home(page: Page) -> Page:
     page.goto(BASE_URL)
     expect(page).to_have_url(re.compile(r"/#home$"))
     return page
+
+@pytest.hookimpl(trylast=True)
+def pytest_sessionfinish(session, exitstatus):
+    print("\n==========================================")
+    print("Test execution completed")
+    print(f"Exit status: {exitstatus}")
+    print("Launching Allure report...")
+    print("==========================================")
+
+    subprocess.Popen(
+        'allure serve "reports/allure-results"',
+        shell=True
+    )
