@@ -54,3 +54,8 @@ class PlayersPage(BasePage):
         self.page.get_by_role("heading", name="Delete Player?").locator("..").get_by_role(
             "button", name="Delete"
         ).click()
+
+    def validate_duplicate_player_details_error_message(self) -> None:
+        expect(
+            self.page.get_by_text("A player with this exact name already exists.")
+        ).to_be_visible()

@@ -61,6 +61,14 @@ def test_player_add_player_details(authenticated_page: Page) -> None:
     player = players_repo.get_player_by_first_name(VALIDATION_PLAYER.first_name)
     assert player is not None, "Player was not added to the database"
 
+def test_duplicate_player_details_error_details(authenticated_page: Page) -> None:
+    players = PlayersPage(authenticated_page)
+    players.open()
+    players.add_player()
+    players.fill_player(VALIDATION_PLAYER.first_name, VALIDATION_PLAYER.last_name, VALIDATION_PLAYER.age)
+    players.save()
+    players.validate_duplicate_player_details_error_message()
+
 def test_player_delete_newly_added_player_details(authenticated_page: Page) -> None:
     players = PlayersPage(authenticated_page)
     players.open()

@@ -17,6 +17,14 @@ def authenticated_page(page: Page) -> Page:
     login.expect_authenticated()
     return page
 
+# @pytest.fixture(scope="session")
+# def browser_type_launch_args():
+#     return {"args": ["--start-maximized"]}
+
+
+# @pytest.fixture(scope="session")
+# def browser_context_args():
+#     return {"viewport": None}
 
 @pytest.fixture
 def public_home(page: Page) -> Page:
