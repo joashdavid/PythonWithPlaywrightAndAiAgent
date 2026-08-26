@@ -3,7 +3,7 @@ import re
 from playwright.sync_api import Page, expect
 
 from pages.players_page import PlayersPage
-from utils.test_data import VALIDATION_PLAYER
+from utils.test_data import VALIDATION_PLAYER, unique_player
 from database.repositories.players_repository import PlayersRepository
 
 
@@ -50,30 +50,71 @@ def test_player_delete_can_be_cancelled(authenticated_page: Page) -> None:
     expect(authenticated_page.get_by_role("heading", name=player_name)).to_be_visible()
 
 
-def test_player_add_player_details(authenticated_page: Page) -> None:
+def test_player_add_player_details(authenticated_page: Page, cleanup_test_players) -> None:
+    """Test adding a new player and verify in database."""
+    test_player = unique_player()
     players = PlayersPage(authenticated_page)
     players.open()
     players.add_player()
-    players.fill_player(VALIDATION_PLAYER.first_name, VALIDATION_PLAYER.last_name, VALIDATION_PLAYER.age)
+    players.fill_player(test_player.first_name, test_player.last_name, test_player.age)
     players.save()
-    # Verify that the player was added successfully in database
-    players_repo = PlayersRepository()
-    player = players_repo.get_player_by_first_name(VALIDATION_PLAYER.first_name)
-    assert player is not None, "Player was not added to the database"
 
-def test_duplicate_player_details_error_details(authenticated_page: Page) -> None:
+    # Verify UI feedback
+    expect(authenticated_page.get_by_role("heading", name=test_player.first_name)).to_be_visible()
+
+    # Verify database persistence
+    db_player = PlayersRepository.get_by_first_name(test_player.first_name)
+    assert db_player is not None, "Player was not added to the database"
+    assert db_player["last_name"] == test_player.last_name, "Player last_name mismatch in database"
+    assert db_player["age"] == test_player.age, "Player age mismatch in database"
+
+    # Track for cleanup
+    cleanup_test_players.append(db_player)
+
+
+def test_duplicate_player_details_error(authenticated_page: Page, cleanup_test_players) -> None:
+    """Test that duplicate player creation shows error message."""
+    test_player = unique_player()
     players = PlayersPage(authenticated_page)
     players.open()
+
+    # Create first player
     players.add_player()
-    players.fill_player(VALIDATION_PLAYER.first_name, VALIDATION_PLAYER.last_name, VALIDATION_PLAYER.age)
+    players.fill_player(test_player.first_name, test_player.last_name, test_player.age)
     players.save()
+
+    # Verify first player was created in DB
+    db_player = PlayersRepository.get_by_first_name(test_player.first_name)
+    assert db_player is not None, "First player creation failed in database"
+    cleanup_test_players.append(db_player)
+
+    # Try to create duplicate
+    players.add_player()
+    players.fill_player(test_player.first_name, test_player.last_name, test_player.age)
+    players.save()
+
+    # Verify error message is shown
     players.validate_duplicate_player_details_error_message()
 
-def test_player_delete_newly_added_player_details(authenticated_page: Page) -> None:
+
+def test_player_delete_newly_added_player(authenticated_page: Page, cleanup_test_players) -> None:
+    """Test deleting a player and verify removal from database."""
+    test_player = unique_player()
     players = PlayersPage(authenticated_page)
     players.open()
-    players.delete_player_detail(VALIDATION_PLAYER.first_name)
-    # Verify that the player was deleted successfully in database
-    players_repo = PlayersRepository()
-    player = players_repo.get_player_by_first_name(VALIDATION_PLAYER.first_name)
-    assert player is None, "Player was not deleted from the database"
+
+    # Create player first
+    players.add_player()
+    players.fill_player(test_player.first_name, test_player.last_name, test_player.age)
+    players.save()
+
+    # Verify player was created in DB
+    db_player = PlayersRepository.get_by_first_name(test_player.first_name)
+    assert db_player is not None, "Player creation failed in database"
+
+    # Delete the player
+    players.delete_player_detail(test_player.first_name)
+
+    # Verify player was deleted from database
+    deleted_player = PlayersRepository.get_by_first_name(test_player.first_name)
+    assert deleted_player is None, "Player was not deleted from the database"

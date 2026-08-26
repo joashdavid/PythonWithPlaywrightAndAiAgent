@@ -6,3 +6,6 @@ reports/
 *.html
 test-results/
 playwright-report/
+allure-report/
+allure-results/
+.playwright-mcp/
