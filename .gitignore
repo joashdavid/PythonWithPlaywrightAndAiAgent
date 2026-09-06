@@ -9,3 +9,4 @@ playwright-report/
 allure-report/
 allure-results/
 .playwright-mcp/
+.claude/

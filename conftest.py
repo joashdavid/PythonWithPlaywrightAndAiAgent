@@ -1,7 +1,6 @@
 import re
-
 import pytest
-from playwright.sync_api import Page, expect
+from playwright.sync_api import APIRequestContext, Page, Playwright, expect
 import subprocess
 from pages.home_page import HomePage
 from pages.login_page import LoginPage
@@ -9,7 +8,7 @@ from utils.config import BASE_URL
 from database.repositories.players_repository import PlayersRepository
 import os
 import shutil
-
+from collections.abc import Generator
 
 @pytest.fixture
 def authenticated_page(page: Page) -> Page:
@@ -20,14 +19,64 @@ def authenticated_page(page: Page) -> Page:
     login.expect_authenticated()
     return page
 
-# @pytest.fixture(scope="session")
-# def browser_type_launch_args():
-#     return {"args": ["--start-maximized"]}
+@pytest.fixture(scope="session")
+def access_token(playwright: Playwright) -> str:
+    supabase_url = os.getenv("SUPABASE_URL")
+    supabase_key = os.getenv("SUPABASE_ANON_KEY")
+    email = os.getenv("TEST_EMAIL")
+    password = os.getenv("TEST_PASSWORD")
 
+    if not all([supabase_url, supabase_key, email, password]):
+        pytest.fail("Required Supabase API environment variables are missing")
 
-# @pytest.fixture(scope="session")
-# def browser_context_args():
-#     return {"viewport": None}
+    auth_context = playwright.request.new_context(
+        base_url=supabase_url,
+        extra_http_headers={
+            "apikey": supabase_key,
+            "Content-Type": "application/json",
+        },
+    )
+
+    try:
+        response = auth_context.post(
+            "/auth/v1/token?grant_type=password",
+            data={
+                "email": email,
+                "password": password,
+            },
+        )
+
+        assert response.status == 200, (
+            f"Login failed: {response.status} {response.text()}"
+        )
+
+        response_body = response.json()
+        token = response_body.get("access_token")
+
+        assert token, "Access token was not returned"
+        return token
+    finally:
+        auth_context.dispose()
+
+@pytest.fixture(scope="session")
+def api_context(
+    playwright: Playwright,
+    access_token: str,
+) -> Generator[APIRequestContext, None, None]:
+    supabase_url = os.getenv("SUPABASE_URL")
+    supabase_key = os.getenv("SUPABASE_ANON_KEY")
+    context = playwright.request.new_context(
+        base_url=supabase_url,
+        extra_http_headers={
+            "apikey": supabase_key,
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json",
+        },
+    )
+
+    yield context
+
+    context.dispose()
 
 @pytest.fixture
 def public_home(page: Page) -> Page:
@@ -73,10 +122,13 @@ def pytest_sessionfinish(session, exitstatus):
     print("\n==========================================")
     print("Test execution completed")
     print(f"Exit status: {exitstatus}")
-    print("Launching Allure report...")
+    results_dir = session.config.getoption("allure_report_dir", default=None)
+    if not results_dir or session.config.option.collectonly:
+        return
+    allure = shutil.which("allure.cmd" if os.name == "nt" else "allure")
+    if not allure:
+        print("Allure CLI not found; results saved to:", results_dir)
+        return
+    print(f"Launching Allure report from {results_dir}...")
     print("==========================================")
-
-    subprocess.Popen(
-        'allure serve "reports/allure-results"',
-        shell=True
-    )
+    subprocess.Popen([allure, "serve", os.path.abspath(results_dir)])
