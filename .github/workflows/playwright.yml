@@ -8,6 +8,7 @@ on:
         description: Select test category
         required: true
         type: choice
+        default: all
         options:
           - all
           - ui
@@ -29,7 +30,7 @@ concurrency:
 
 jobs:
   automation-tests:
-    name: Playwright UI and DB Tests
+    name: Playwright Automation Tests
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -60,10 +61,44 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip install supabase
 
-      - name: Verify environment configuration
+      - name: Validate Required Environment Variables
         run: |
-          python -c "import os; keys=['BASE_URL','SUPABASE_URL','SUPABASE_ANON_KEY','TEST_EMAIL','TEST_PASSWORD','VERCEL_AUTOMATION_BYPASS_SECRET']; [print(f'{k}: {bool(os.getenv(k))}') for k in keys]"
-          
+          python - <<'PY'
+          import os
+          import sys
+
+          required = [
+              "BASE_URL",
+              "SUPABASE_URL",
+              "SUPABASE_ANON_KEY",
+              "TEST_EMAIL",
+              "TEST_PASSWORD",
+          ]
+
+          missing = []
+
+          for key in required:
+              available = bool(os.getenv(key))
+              print(f"{key}: {'AVAILABLE' if available else 'MISSING'}")
+
+              if not available:
+                  missing.append(key)
+
+          # Optional: required only when Vercel deployment protection
+          # needs automation bypass.
+          bypass = bool(os.getenv("VERCEL_AUTOMATION_BYPASS_SECRET"))
+          print(
+              "VERCEL_AUTOMATION_BYPASS_SECRET: "
+              + ("AVAILABLE" if bypass else "MISSING")
+          )
+
+          if missing:
+              print(f"Missing required secrets: {', '.join(missing)}")
+              sys.exit(1)
+
+          print("Environment validation successful.")
+          PY
+
       - name: Verify Installed Packages
         run: |
           python --version
@@ -72,7 +107,7 @@ jobs:
           python -m pip show allure-pytest
           python -m pip show pytest-playwright
 
-      - name: Verify Allure Plugin Registration
+      - name: Verify Allure Plugin
         run: |
           python -c "import allure_pytest; print('Allure imported successfully')"
           python -m pytest --help | grep -E "alluredir|clean-alluredir"
@@ -82,40 +117,29 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Create Reports Directory
-        run: |
-          mkdir -p reports
+        run: mkdir -p reports
 
-      # - name: Run Automation Tests
-      #   run: |
-      #     python -m pytest -v --tb=short \
-      #       --junitxml=reports/junit.xml
-
-      # - name: Upload Test Reports
-      #   if: always()
-      #   uses: actions/upload-artifact@v5
-      #   with:
-      #     name: playwright-test-reports
-      #     path: |
-      #       reports/
-      #       test-results/
-      #     if-no-files-found: warn
-      #     retention-days: 14
       - name: Run Selected Tests
         env:
           TEST_TYPE: ${{ inputs.test_type || 'all' }}
         run: |
+          echo "Selected test category: $TEST_TYPE"
+
           case "$TEST_TYPE" in
             ui)
-              python -m pytest -m ui -v
+              python -m pytest -m ui -v --tb=short
               ;;
             api)
-              python -m pytest -m api -v
+              python -m pytest -m api -v --tb=short
+              ;;
+            db)
+              python -m pytest -m db -v --tb=short
               ;;
             all)
-              python -m pytest -v
+              python -m pytest -v --tb=short
               ;;
             *)
-              echo "Invalid test category"
+              echo "Invalid test category: $TEST_TYPE"
               exit 1
               ;;
           esac
@@ -124,6 +148,9 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: test-reports
-          path: reports/
+          name: playwright-test-reports
+          path: |
+            reports/
+            test-results/
           if-no-files-found: warn
+          retention-days: 14
