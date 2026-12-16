@@ -40,6 +40,7 @@ jobs:
       SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
       TEST_EMAIL: ${{ secrets.TEST_EMAIL }}
       TEST_PASSWORD: ${{ secrets.TEST_PASSWORD }}
+      VERCEL_AUTOMATION_BYPASS_SECRET: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
 
     steps:
       - name: Checkout Repository
@@ -59,6 +60,10 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip install supabase
 
+      - name: Verify environment configuration
+        run: |
+          python -c "import os; keys=['BASE_URL','SUPABASE_URL','SUPABASE_ANON_KEY','TEST_EMAIL','TEST_PASSWORD','VERCEL_AUTOMATION_BYPASS_SECRET']; [print(f'{k}: {bool(os.getenv(k))}') for k in keys]"
+          
       - name: Verify Installed Packages
         run: |
           python --version
