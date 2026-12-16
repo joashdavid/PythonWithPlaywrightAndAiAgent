@@ -1,0 +1,82 @@
+
+name: Python Playwright Automation
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: playwright-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  automation-tests:
+
+    name: Playwright UI and DB Tests
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 30
+
+    env:
+      PYTHONUNBUFFERED: "1"
+
+      BASE_URL: ${{ secrets.BASE_URL }}
+
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+
+      SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+
+    steps:
+
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: "pip"
+
+      - name: Upgrade pip
+        run: |
+          python -m pip install --upgrade pip
+
+      - name: Install Dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Install Playwright Browser
+        run: |
+          python -m playwright install --with-deps chromium
+
+      - name: Create Reports Directory
+        run: |
+          mkdir -p reports
+
+      - name: Run Automation Tests
+        run: |
+          python -m pytest -v --tb=short \
+            --junitxml=reports/junit.xml
+
+      - name: Upload Test Reports
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: playwright-test-reports
+          path: |
+            reports/
+            test-results/
+            allure-results/
+          if-no-files-found: ignore
+          retention-days: 14
