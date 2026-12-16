@@ -56,6 +56,14 @@ jobs:
       - name: Install Dependencies
         run: |
           pip install -r requirements.txt
+          python -m pip install supabase
+      
+      - name: Verify Supabase installation
+        run: |
+          python --version
+          python -m pip --version
+          python -m pip show supabase
+          python -c "import supabase; print('Supabase import successful')"
 
       - name: Install Playwright Browser
         run: |
