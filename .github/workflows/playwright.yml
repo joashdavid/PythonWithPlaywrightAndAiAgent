@@ -36,7 +36,8 @@ jobs:
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
 
       SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
-
+      TEST_USER_EMAIL: ${{ secrets.TEST_EMAIL }}
+      TEST_USER_PASSWORD: ${{ secrets.TEST_PASSWORD }}
     steps:
 
       - name: Checkout Repository
