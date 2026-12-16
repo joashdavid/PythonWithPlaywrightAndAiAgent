@@ -2,13 +2,23 @@
 name: Python Playwright Automation
 
 on:
+  workflow_dispatch:
+    inputs:
+      test_type:
+        description: Select test category
+        required: true
+        type: choice
+        options:
+          - all
+          - ui
+          - api
+          - db
+
   push:
     branches: [main]
 
   pull_request:
     branches: [main]
-
-  workflow_dispatch:
 
 permissions:
   contents: read
@@ -28,8 +38,8 @@ jobs:
       BASE_URL: ${{ secrets.BASE_URL }}
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
-      TEST_USER_EMAIL: ${{ secrets.TEST_EMAIL }}
-      TEST_USER_PASSWORD: ${{ secrets.TEST_PASSWORD }}
+      TEST_EMAIL: ${{ secrets.TEST_EMAIL }}
+      TEST_PASSWORD: ${{ secrets.TEST_PASSWORD }}
 
     steps:
       - name: Checkout Repository
@@ -70,18 +80,45 @@ jobs:
         run: |
           mkdir -p reports
 
-      - name: Run Automation Tests
-        run: |
-          python -m pytest -v --tb=short \
-            --junitxml=reports/junit.xml
+      # - name: Run Automation Tests
+      #   run: |
+      #     python -m pytest -v --tb=short \
+      #       --junitxml=reports/junit.xml
 
-      - name: Upload Test Reports
+      # - name: Upload Test Reports
+      #   if: always()
+      #   uses: actions/upload-artifact@v5
+      #   with:
+      #     name: playwright-test-reports
+      #     path: |
+      #       reports/
+      #       test-results/
+      #     if-no-files-found: warn
+      #     retention-days: 14
+      - name: Run Selected Tests
+        env:
+          TEST_TYPE: ${{ inputs.test_type || 'all' }}
+        run: |
+          case "$TEST_TYPE" in
+            ui)
+              python -m pytest -m ui -v
+              ;;
+            api)
+              python -m pytest -m api -v
+              ;;
+            all)
+              python -m pytest -v
+              ;;
+            *)
+              echo "Invalid test category"
+              exit 1
+              ;;
+          esac
+
+      - name: Upload Reports
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v4
         with:
-          name: playwright-test-reports
-          path: |
-            reports/
-            test-results/
+          name: test-reports
+          path: reports/
           if-no-files-found: warn
-          retention-days: 14

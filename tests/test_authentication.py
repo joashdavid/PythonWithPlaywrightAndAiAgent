@@ -4,8 +4,9 @@ from playwright.sync_api import Page, expect
 
 from pages.home_page import HomePage
 from pages.login_page import LoginPage
+import pytest
 
-
+@pytest.mark.ui
 def test_empty_login_is_rejected(page: Page) -> None:
     page.goto("https://snooker-management-sooty.vercel.app/#home")
     login = LoginPage(page)
@@ -14,7 +15,7 @@ def test_empty_login_is_rejected(page: Page) -> None:
 
     login.expect_login_error("Please enter email and password")
 
-
+@pytest.mark.ui
 def test_invalid_login_is_rejected(page: Page) -> None:
     page.goto("https://snooker-management-sooty.vercel.app/#home")
     login = LoginPage(page)
@@ -26,7 +27,7 @@ def test_invalid_login_is_rejected(page: Page) -> None:
     login.expect_login_error("Invalid login credentials")
     expect(page.get_by_role("button", name="Logout")).not_to_be_visible()
 
-
+@pytest.mark.ui
 def test_logout_returns_to_public_home(authenticated_page: Page) -> None:
     HomePage(authenticated_page).logout()
 
