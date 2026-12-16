@@ -3,12 +3,10 @@ name: Python Playwright Automation
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
 
   pull_request:
-    branches:
-      - main
+    branches: [main]
 
   workflow_dispatch:
 
@@ -21,56 +19,50 @@ concurrency:
 
 jobs:
   automation-tests:
-
     name: Playwright UI and DB Tests
-
     runs-on: ubuntu-latest
-
     timeout-minutes: 30
 
     env:
       PYTHONUNBUFFERED: "1"
-
       BASE_URL: ${{ secrets.BASE_URL }}
-
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-
       SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
       TEST_USER_EMAIL: ${{ secrets.TEST_EMAIL }}
       TEST_USER_PASSWORD: ${{ secrets.TEST_PASSWORD }}
-    steps:
 
+    steps:
       - name: Checkout Repository
         uses: actions/checkout@v7
 
       - name: Setup Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.14"
-          cache: "pip"
+          python-version: "3.13"
+          cache: pip
 
       - name: Upgrade pip
-        run: |
-          python -m pip install --upgrade pip
+        run: python -m pip install --upgrade pip
 
       - name: Install Dependencies
         run: |
-          pip install -r requirements.txt
+          python -m pip install -r requirements.txt
           python -m pip install supabase
-      
-      - name: Verify Supabase installation
+
+      - name: Verify Installed Packages
         run: |
           python --version
-          python -m pip --version
+          python -m pip show pytest
           python -m pip show supabase
-          python -c "import supabase; print('Supabase import successful')"
-      
-      - name: Verify Allure plugin
-        run: |
           python -m pip show allure-pytest
-          python -m pytest --help
+          python -m pip show pytest-playwright
 
-      - name: Install Playwright Browser
+      - name: Verify Allure Plugin Registration
+        run: |
+          python -c "import allure_pytest; print('Allure imported successfully')"
+          python -m pytest --help | grep -E "alluredir|clean-alluredir"
+
+      - name: Install Playwright Browsers
         run: |
           python -m playwright install --with-deps chromium
 
@@ -91,6 +83,5 @@ jobs:
           path: |
             reports/
             test-results/
-            allure-results/
-          if-no-files-found: ignore
+          if-no-files-found: warn
           retention-days: 14
