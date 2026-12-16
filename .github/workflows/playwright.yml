@@ -68,7 +68,7 @@ jobs:
       - name: Verify Allure plugin
         run: |
           python -m pip show allure-pytest
-           python -m pytest --help
+          python -m pytest --help
 
       - name: Install Playwright Browser
         run: |
