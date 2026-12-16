@@ -24,10 +24,11 @@ class HomePage(BasePage):
         expect(self.page.get_by_text("Teams", exact=True).first).to_be_visible()
         expect(self.page.get_by_text("Matches", exact=True)).to_be_visible()
         expect(self.page.get_by_text(re.compile(r"^(Completed|Not Started)$"))).to_be_visible()
-        champion_card = self.page.get_by_text("Latest Champion", exact=True)
-        no_champion_state = self.page.get_by_text("Not Started", exact=True)
-        expect(champion_card.or_(no_champion_state)).to_be_visible()
-
+        expect(self.page.get_by_text("Latest Champion", exact=True).first).to_be_visible()
+        expect(self.page.get_by_text("Not Started", exact=True)).to_be_visible()
+        # champion_card = self.page.get_by_text("Latest Champion", exact=True)
+        # no_champion_state = self.page.get_by_text("Not Started", exact=True)
+        # expect(champion_card.or_(no_champion_state)).to_be_visible()
     def logout(self) -> None:
         logout = self.page.get_by_role("button", name="Logout")
         if logout.is_visible():
