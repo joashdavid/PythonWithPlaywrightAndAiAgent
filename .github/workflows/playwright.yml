@@ -64,6 +64,11 @@ jobs:
           python -m pip --version
           python -m pip show supabase
           python -c "import supabase; print('Supabase import successful')"
+      
+      - name: Verify Allure plugin
+        run: |
+          python -m pip show allure-pytest
+           python -m pytest --help
 
       - name: Install Playwright Browser
         run: |
